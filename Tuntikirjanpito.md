@@ -1,1 +1,1 @@
-09.03.2014: Projektin luonti, Herokun ja Travisin alustukset 4h
+09.03.2014: Projektin luonti, Herokun ja Travisin alustukset   4h
