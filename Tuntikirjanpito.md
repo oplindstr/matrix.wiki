@@ -1,3 +1,9 @@
 09.03.2015: Projektin luonti, Herokun ja Travisin alustukset   4h  
 
 10.03.2015: Lisätty tapahtumat ja navigointipalkki    1h
+
+
+
+18.03.2015: Huutopussisivujen hienosäätöä    1h
+
+19.03.2015: Lisätty huutopussiin pelit ja kädet, pelin lisäystä aloitettu    2h
