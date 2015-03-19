@@ -2,7 +2,7 @@
 
 10.03.2015: Lisätty tapahtumat ja navigointipalkki    1h
 
-
+16.03.2015: Luotu huutopussisivut    1h
 
 18.03.2015: Huutopussisivujen hienosäätöä    1h
 
