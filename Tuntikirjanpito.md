@@ -7,3 +7,5 @@
 18.03.2015: Huutopussisivujen hienosäätöä    1h
 
 19.03.2015: Lisätty huutopussiin pelit ja kädet, pelin lisäystä aloitettu    2h
+
+25.03.2015: Huutopussin edistämistä    2h
