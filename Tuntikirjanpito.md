@@ -10,6 +10,8 @@
 
 25.03.2015: Huutopussin edistämistä    2h
 
-02.04.2015: Huutopussi: käden lisäyslomakkeen toiminnan kehitys      5h
+02.04.2015: Huutopussi: käsien lisäyslomakkeen toiminnan kehitys      5h
 
 03.04.2015: - || -    4h
+
+04.04.2015: Käsien lisäyslomake valmiiksi   4h
