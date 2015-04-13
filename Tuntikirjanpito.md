@@ -15,3 +15,5 @@
 03.04.2015: - || -    4h
 
 04.04.2015: Käsien lisäyslomake valmiiksi   4h
+
+13.04.2015: Huutopussiin yksityisyysasetuksia ja pieniä muutoksia 2h
