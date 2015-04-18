@@ -19,3 +19,5 @@
 13.04.2015: Huutopussiin yksityisyysasetuksia ja pieniä muutoksia 2h
 
 16.04.2015: Ensimmäiset testit ja jatkuva integraatio kuntoon 2h
+
+18.04.2015: Muokattu huutopussipelisivun asettelua 1h
