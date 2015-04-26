@@ -21,3 +21,9 @@
 16.04.2015: Ensimmäiset testit ja jatkuva integraatio kuntoon 2h
 
 18.04.2015: Muokattu huutopussipelisivun asettelua 1h
+
+23.04.2015: Kehitetty sivun ulkonäköä 3h
+
+25.04.2015: Lisätty sivuja ja aloitettu tapahtumasivujen tekemistä, tapahtumasivun asettelua 3h
+
+26.04.2015: Tapahtumien käsittelyä ja lisää sivujen asettelua 5h
