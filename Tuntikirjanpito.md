@@ -27,3 +27,5 @@
 25.04.2015: Lisätty sivuja ja aloitettu tapahtumasivujen tekemistä, tapahtumasivun asettelua 3h
 
 26.04.2015: Tapahtumien käsittelyä ja lisää sivujen asettelua 5h
+
+27.04.2015: Lisää tapahtumatoiminnallisuutta 3h
