@@ -29,3 +29,5 @@
 26.04.2015: Tapahtumien käsittelyä ja lisää sivujen asettelua 5h
 
 27.04.2015: Lisää tapahtumatoiminnallisuutta 3h
+
+02.05.2015: Käyttöliittymätestejä 3h
