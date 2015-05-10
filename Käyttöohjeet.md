@@ -6,6 +6,10 @@ Tapahtumia voi tarkastella valitsemalla "Kalenteri" yläpalkista. Sivulla voi li
 
 Valitsemalla yläpalkista "Toiminta" -kohdan alasvetovalikosta "Kerhot", ja siellä klikkaamalla "Jätkäntappajat", pääsee Jätkäntappajien (huutopussikerhon) pääsivulle. Sieltä löytyy pelaajien ratingit ja mahdollisuus aloittaa uusia pelejä, jatkaa keskeneräisiä pelejä, lisätä uusi pelaajia ja lisätä pelituloksia suoraan. Ratingit lasketaan [Trueskill](http://research.microsoft.com/en-us/projects/trueskill/)-systeemin avulla ja paremmuusjärjestys perustuu "Vahvuus"-kenttään (Odotusarvo - 3*Keskihajonta).
 
+Käyttäjät ja pelaajan luominen
+
+Sivuston ylläpitäjän täytyy erikseen aktivoida sivun uudet käyttäjät, jotta he pääsevät käyttämään Jätkäntappajien sivuja. Aktivoitu käyttäjä voi liittyä ratingeihin luomalla pelaajan etusivulta. Tämä pelaaja linkittyy pelaajan käyttäjätunnukseen. Jos pelaajalinkitys on jo, lisätään vain uusi pelaaja ratinglistoille. Ylläpitäjä voi myöhemmin linkittää tämän pelaajan käyttäjälle. Uudella pelaajalla on aina odotusarvo 1500 ja keskihajonta 500.
+
 Uusi peli aloitetaan valitsemalla pelaajat ja klikkaamalla "Aloita peli". Seuraavalla sivulla syötetään jokaisessa jaossa saadut pisteet ja jaon tiedot lomakkeeseen. Lyhyesti sanottuna sarakkeisiin, joissa lukee pelaajien nimet, laitetaan jaossa saadut pisteet, joita sivu laskee koko ajan yhteen, kunnes jommalla kummalla parilla on 500 pistettä. Loput kentät ovat vain tilastoja varten. Peliin saa rajattomasti lisää jakoja (Hand) napista "Lisää käsi".
 
 Pelin tallennus
