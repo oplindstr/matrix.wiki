@@ -4,7 +4,8 @@ Tapahtumia voi tarkastella valitsemalla "Kalenteri" yläpalkista. Sivulla voi li
 
 # Huutopussi
 
-## Huutopussisivuja voi testata käyttäjätunnuksella tunnus: test, salasana: test
+### Huutopussisivuja voi testata käyttäjätunnuksella tunnus: test, salasana: test
+Tietojen näkyvyys tälläkin tunnuksella on hieman rajoitettua, sillä rating-systeemi on oikeasti kerhon käytössä
 
 Valitsemalla yläpalkista "Toiminta" -kohdan alasvetovalikosta "Kerhot", ja siellä klikkaamalla "Jätkäntappajat", pääsee Jätkäntappajien (huutopussikerhon) pääsivulle. Sieltä löytyy pelaajien ratingit ja mahdollisuus aloittaa uusia pelejä, jatkaa keskeneräisiä pelejä, lisätä uusi pelaajia ja lisätä pelituloksia suoraan. Ratingit lasketaan [Trueskill](http://research.microsoft.com/en-us/projects/trueskill/)-systeemin avulla ja paremmuusjärjestys perustuu "Vahvuus"-kenttään (Odotusarvo - 3*Keskihajonta).
 
