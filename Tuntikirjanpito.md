@@ -31,3 +31,5 @@
 27.04.2015: Lisää tapahtumatoiminnallisuutta 3h
 
 02.05.2015: Käyttöliittymätestejä 3h
+
+10.05.2015: Lisää testejä, dokumentit ja projektin viimeistely 5h
