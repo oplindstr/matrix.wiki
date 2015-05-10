@@ -1,0 +1,1 @@
+Sovellusta on testattu melko kokonaisvaltaisesti. Osan testeistä sai pienellä muokkauksella scaffoldin generoimista testeistä. Niiden lisäksi testauksessa on painotettu käyttöliittymätestausta (Capybara), jolla on testattu tärkeimmät toiminnot (muun muassa huutopussipelin aloitus, pisteiden syöttö ja pelin tallennus, jonka pitäisi vaikuttaa ratingeihin oikein).
