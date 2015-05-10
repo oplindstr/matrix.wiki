@@ -1,0 +1,1 @@
+![](https://github.com/oplindstr/matrix/blob/master/app/assets/images/kaavio.png)
